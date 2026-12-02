@@ -18,17 +18,17 @@ export default function Members() {
         <div className="membersHero__orb membersHero__orb--one" aria-hidden="true" />
         <div className="membersHero__orb membersHero__orb--two" aria-hidden="true" />
         <div className="membersHero__inner">
-          <span className="membersEyebrow"><i /> گروه تئاتر ژو / آدم‌های پشت صحنه</span>
+          <span className="membersEyebrow"><i />گروه تئاتر ژو</span>
           <h1>هر اجرا،<br /><span>حاصل کنار هم بودن ماست.</span></h1>
-          <p>ژو را آدم‌هایی می‌سازند که هرکدام نگاه، تجربه و سهم خودشان را به صحنه می‌آورند. اینجا فرصتی است برای آشنایی با آن‌ها.</p>
-          <div className="membersHero__foot"><span>اعضای گروه</span><span>PEOPLE OF ZHOU</span></div>
+          <p></p>
+          <div className="membersHero__foot"><span>اعضای گروه ژو</span><span>PEOPLE OF ZHOW</span></div>
         </div>
       </header>
       <section className="membersDirectory" aria-labelledby="members-title">
         <div className="membersSectionHead">
           <div>
             <span className="membersKicker">THE PEOPLE BEHIND THE STORIES</span>
-            <h2 id="members-title">اعضای گروه<span>ژو</span></h2>
+            <h2 id="members-title"><span></span></h2>
           </div>
           <p> یک مسیر مشترک؛ از کارگردانی و بازیگری تا طراحی صحنه.</p>
         </div>

@@ -32,7 +32,7 @@ export default function Gallery() {
       <div className="galleryWrap">
         <header className="galleryMasthead">
           <div className="galleryIntro">
-            <span className="galleryEyebrow">ZHO THEATRE <i /> PERFORMANCE ARCHIVE</span>
+            <span className="galleryEyebrow">ZHOW THEATRE <i /> PERFORMANCE ARCHIVE</span>
             <h1 className="galleryTitle">هر اجرا،<br /><em>یک جهان</em></h1>
             <p className="gallerySub">
               ردِ لحظه‌هایی که روی صحنه جان گرفتند؛ روایت تصویری اجراهای گروه تئاتر ژو.
