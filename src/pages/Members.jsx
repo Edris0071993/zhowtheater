@@ -1,10 +1,14 @@
 import "../styles/members.css";
+import abbasPhoto from "../assets/images/members/abbas.jpg";
+import edrisPhoto from "../assets/images/members/edris.png";
+import elnazPhoto from "../assets/images/members/elnaz.jpg";
+import hoseinPhoto from "../assets/images/members/hosein.jpg";
 
 const members = [
-  { id: "abbas-dehghan", number: "۰۱", name: "عباس دهقان", role: "کارگردان · بازیگر" },
-  { id: "edris-khaki-khizadeh", number: "۰۲", name: "ادریس خاکی‌زاده", role: "کارگردان · بازیگر" },
-  { id: "elnaz-mohammadizadeh", number: "۰۳", name: "الناز محمدی‌زاده", role: "طراح صحنه · بازیگر" },
-  { id: "hossein-khazaei", number: "۰۴", name: "حسین خزایی", role: "طراح صحنه · بازیگر" },
+  { id: "abbas-dehghan", number: "۰۱", name: "عباس دهقان", role: "کارگردان · بازیگر", photo: abbasPhoto },
+  { id: "edris-khaki-khizadeh", number: "۰۲", name: "ادریس خاکی‌زاده", role: "کارگردان · بازیگر", photo: edrisPhoto },
+  { id: "elnaz-mohammadizadeh", number: "۰۳", name: "الناز محمدی‌زاده", role: "طراح صحنه · بازیگر", photo: elnazPhoto },
+  { id: "hossein-khazaei", number: "۰۴", name: "حسین خزایی", role: "طراح صحنه · بازیگر", photo: hoseinPhoto },
 ];
 
 export default function Members() {
@@ -32,11 +36,8 @@ export default function Members() {
           {members.map((member) => (
             <article className="memberCard" key={member.id}>
               <div className="memberCard__portrait">
+                <img className="memberCard__image" src={member.photo} alt={`پرتره ${member.name}`} />
                 <div className="memberCard__frame" aria-hidden="true" />
-                <div className="memberCard__placeholder">
-                  <span className="memberCard__glyph">ژ</span>
-                  <span>تصویر عضو</span>
-                </div>
                 <span className="memberCard__index">{member.number}</span>
                 <span className="memberCard__corner" aria-hidden="true">↙</span>
               </div>
@@ -47,7 +48,6 @@ export default function Members() {
             </article>
           ))}
         </div>
-        <p className="membersNote">قاب‌های تصویر آماده‌اند؛ عکس پرتره هر عضو را بعداً می‌توانی در جایگاه مخصوص خودش اضافه کنی.</p>
       </section>
       <footer className="membersClosing">
         <span className="membersKicker">A COMPANY IS MORE THAN A STAGE</span>
