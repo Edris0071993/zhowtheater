@@ -1,7 +1,7 @@
 :root {
-  --g-bg: #c9a77c;
-  --g-fg: #f4f0eb;
-  --g-muted: #aaa39d;
+  --g-bg: #495757;
+  --g-fg: #251a0b;
+  --g-muted: #000000;
   --g-accent: #c9a77c;
   --g-line: rgba(244, 240, 235, .17);
 }
