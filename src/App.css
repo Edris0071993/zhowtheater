@@ -23,3 +23,46 @@ main {
   padding: 20px;
 }
 
+
+/* ===== Responsive foundation ===== */
+html {
+  width: 100%;
+  min-width: 320px;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: 84px;
+}
+body, #root, .App {
+  width: 100%;
+  min-width: 320px;
+}
+body {
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+img, video, svg, canvas {
+  max-width: 100%;
+}
+img, video {
+  height: auto;
+}
+button, input, textarea, select {
+  font: inherit;
+}
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+main {
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  html { scroll-padding-top: 72px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
