@@ -25,6 +25,7 @@
 .memberCard { min-width:0; }
 .memberCard__portrait { position:relative; isolation:isolate; overflow:hidden; aspect-ratio:4/5; padding:12px; background:linear-gradient(145deg,#e1eef9,#f1f7fd 52%,#d7e8f7); border:1px solid rgba(83,133,179,.2); }
 .memberCard__portrait::before { content:""; position:absolute; z-index:-1; width:72%; aspect-ratio:1; top:13%; left:14%; border-radius:50%; border:1px solid rgba(93,146,192,.25); box-shadow:0 0 0 18px rgba(255,255,255,.18),0 0 0 38px rgba(255,255,255,.12); }
+.memberCard__image { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 35%; display:block; }
 .memberCard__frame { position:absolute; inset:12px; border:1px solid rgba(255,255,255,.88); pointer-events:none; }
 .memberCard__placeholder { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; color:#7896b1; font-size:11px; letter-spacing:.04em; }
 .memberCard__glyph { display:grid; place-items:center; width:76px; height:76px; border-radius:50%; border:1px solid rgba(91,144,191,.32); background:rgba(255,255,255,.42); color:#6c9bc5; font-size:36px; font-weight:300; }
