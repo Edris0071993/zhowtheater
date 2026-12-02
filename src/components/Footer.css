@@ -91,3 +91,22 @@ a.contact-footer__item:hover {
     font-size: 10px;
   }
 }
+
+
+/* ===== Responsive footer refinements ===== */
+.contact-footer { min-width: 0; }
+.contact-footer__item { min-width: 0; }
+@media (max-width: 700px) {
+  .contact-footer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 16px;
+    padding: 18px 16px;
+  }
+  .contact-footer__brand { grid-column: 1 / -1; }
+  .contact-footer__address { grid-column: 1 / -1; }
+}
+@media (max-width: 380px) {
+  .contact-footer { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .contact-footer__brand { align-items: flex-start; flex-direction: column; gap: 5px; }
+  .contact-footer__address { grid-column: auto; }
+}
